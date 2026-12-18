@@ -95,6 +95,10 @@ $document->generateId();    // "https://openvex.dev/docs/public/vex-8ed99017…"
 - Timestamps finer than microseconds (Go emits nanoseconds) are truncated on parse; the
   canonical hash only uses whole seconds, so a document's identity is unaffected.
 
+## Further reading
+
+- [Consuming vulnerability impact statements](docs/consuming-vex.md)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
